@@ -1,6 +1,6 @@
 {
   "version": "1.17",
-  "build": 43,
-  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.17-b43/Mango-Loom.dmg",
-  "notes": "Lower the disk-space guard from 4GB/3GB down to 200MB: block start and auto-stop-and-save only when free space actually gets tight, instead of reserving multiple GB headroom that short recordings never needed."
+  "build": 44,
+  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.17-b44/Mango-Loom.dmg",
+  "notes": "New Timestamps button in Transcribe: shows the transcript second by second, each line starting with when it was said (e.g. [00:07]). Included when you copy or download the transcript; press again for plain text."
 }
