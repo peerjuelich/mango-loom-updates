@@ -1,6 +1,6 @@
 {
-  "version": "1.17",
-  "build": 44,
-  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.17-b44/Mango-Loom.dmg",
-  "notes": "New Timestamps button in Transcribe: shows the transcript second by second, each line starting with when it was said (e.g. [00:07]). Included when you copy or download the transcript; press again for plain text."
+  "version": "1.18",
+  "build": 45,
+  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.18-b45/Mango-Loom.dmg",
+  "notes": "Safer retakes and recording recovery, fixes for audio and camera exports, and improvements to sharing and updates. Transcribe can now save SRT subtitles. Finish any recording or export before installing."
 }
