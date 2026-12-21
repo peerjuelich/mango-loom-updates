@@ -1,6 +1,6 @@
 {
-  "version": "1.19",
-  "build": 46,
-  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.19-b46/Mango-Loom.dmg",
-  "notes": "Use the × at the top right of the recording area to clear it before or after recording. The camera bubble and its controls now follow you when you switch to a full-screen app. Finish any recording or export before installing."
+  "version": "1.20",
+  "build": 47,
+  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.20-b47/Mango-Loom.dmg",
+  "notes": "The camera bubble now uses a separate camera feed to keep your face in the recording during full-screen window switches. Mango Loom combines the tracks locally when you finish. Allow extra disk space and time to save. Finish recording or exporting before installing."
 }
