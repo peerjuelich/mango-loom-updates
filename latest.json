@@ -1,6 +1,6 @@
 {
-  "version": "1.18",
-  "build": 45,
-  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.18-b45/Mango-Loom.dmg",
-  "notes": "Safer retakes and recording recovery, fixes for audio and camera exports, and improvements to sharing and updates. Transcribe can now save SRT subtitles. Finish any recording or export before installing."
+  "version": "1.19",
+  "build": 46,
+  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.19-b46/Mango-Loom.dmg",
+  "notes": "Use the × at the top right of the recording area to clear it before or after recording. The camera bubble and its controls now follow you when you switch to a full-screen app. Finish any recording or export before installing."
 }
