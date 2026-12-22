@@ -1,6 +1,6 @@
 {
-  "version": "1.26",
-  "build": 53,
-  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.26-b53/Mango-Loom.dmg",
-  "notes": "Fixes a permission error when saving speaker names for recordings dropped from Voice Memos. Mango Loom now saves these transcripts in Downloads, with a link to show the file in Finder. It also falls back to Downloads if the original folder becomes unavailable or read-only.\n\nYou can preview voices and retry transcription even after the temporary file expires. Dropping the same audio again restores the saved speaker labels. Keep the original memo for future use.\n\nFinish recording or exporting before installing. Developer ID signed. Apple notarization remains unresolved."
+  "version": "1.27",
+  "build": 54,
+  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.27-b54/Mango-Loom.dmg",
+  "notes": "Mango Loom now checks detected speech against the transcript. On macOS 26 and later it retries missed passages on this Mac. Look for [Unclear speech] and play the line to review a gap the recognizer could not resolve. Automatic language selection is less likely to let a single uncertain word obscure a reply.\n\nRe-transcribe an existing recording to run the new checks. Keep the original audio. Brief replies, overlap and unclear words may still be missed.\n\nFinish recording or exporting before installing. Developer ID signed. Apple notarization remains unresolved."
 }
