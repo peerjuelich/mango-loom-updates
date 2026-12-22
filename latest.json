@@ -1,6 +1,6 @@
 {
-  "version": "1.23",
-  "build": 50,
-  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.23-b50/Mango-Loom.dmg",
-  "notes": "Mango Loom now follows language changes on your Mac. Meeting mode transcribes your microphone and Mac audio separately, even during overlap. Use Name speakers in Library or Transcribe to rename both sides. People sharing one audio source still share a label.\n\nAlso included since 1.20: simpler recording controls, saved notes, and optional password-protected links with expiry on a configured private sharing server.\n\nFinish recording or exporting before installing. This build is Developer ID signed. Apple notarization is still pending resolution."
+  "version": "1.24",
+  "build": 51,
+  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.24-b51/Mango-Loom.dmg",
+  "notes": "Transcribe can now group different voices recorded on one microphone, including speakerphone calls. Open Name speakers to play a sample or click the timeline, then enter names. Play any labeled transcript line to check it. Meeting mode still keeps your microphone and Mac audio separate.\n\nVoice processing runs on your Mac. The update includes offline voice models. Echo, short turns and overlapping speech can cause mistakes. Finish recording or exporting before installing. Developer ID signed. Apple notarization remains unresolved."
 }
