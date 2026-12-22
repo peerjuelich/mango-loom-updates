@@ -1,6 +1,6 @@
 {
-  "version": "1.25",
-  "build": 52,
-  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.25-b52/Mango-Loom.dmg",
-  "notes": "Mango Loom can now remember voices across recordings. In Name speakers, check the sample, enter a name, select Remember and save. Use this only with the speaker\u2019s permission. Future transcripts use saved names for strong matches. Use Add sample to confirm the same person in a different recording. When a profile has multiple samples, at least two must agree. Similar matches are left unnamed. Check the results before sharing.\n\nYou can now give multiple speaker rows the same name and still edit them separately. Saved profiles stay in this Mac\u2019s Keychain. Pause matching or forget individual voices in Settings \u2192 Voice profiles.\n\nFinish recording or exporting before installing. Developer ID signed. Apple notarization remains unresolved."
+  "version": "1.26",
+  "build": 53,
+  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.26-b53/Mango-Loom.dmg",
+  "notes": "Fixes a permission error when saving speaker names for recordings dropped from Voice Memos. Mango Loom now saves these transcripts in Downloads, with a link to show the file in Finder. It also falls back to Downloads if the original folder becomes unavailable or read-only.\n\nYou can preview voices and retry transcription even after the temporary file expires. Dropping the same audio again restores the saved speaker labels. Keep the original memo for future use.\n\nFinish recording or exporting before installing. Developer ID signed. Apple notarization remains unresolved."
 }
