@@ -1,6 +1,6 @@
 {
-  "version": "1.20",
-  "build": 47,
-  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.20-b47/Mango-Loom.dmg",
-  "notes": "The camera bubble now uses a separate camera feed to keep your face in the recording during full-screen window switches. Mango Loom combines the tracks locally when you finish. Allow extra disk space and time to save. Finish recording or exporting before installing."
+  "version": "1.23",
+  "build": 50,
+  "url": "https://github.com/peerjuelich/mango-loom-updates/releases/download/v1.23-b50/Mango-Loom.dmg",
+  "notes": "Mango Loom now follows language changes on your Mac. Meeting mode transcribes your microphone and Mac audio separately, even during overlap. Use Name speakers in Library or Transcribe to rename both sides. People sharing one audio source still share a label.\n\nAlso included since 1.20: simpler recording controls, saved notes, and optional password-protected links with expiry on a configured private sharing server.\n\nFinish recording or exporting before installing. This build is Developer ID signed. Apple notarization is still pending resolution."
 }
